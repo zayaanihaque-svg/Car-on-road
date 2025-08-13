@@ -1,0 +1,26 @@
+body {
+    background-image: url(./eamd_2xz0_201217_ss4mp_generated.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: hidden;
+}
+
+img {
+    position: absolute;
+    top: 400px;
+    right: 100%;
+    animation: run 4s linear infinite ;
+}
+
+@keyframes run {
+    0% {
+        top: 400;
+        right: 0;
+    }
+
+    100% {
+        top: 400;
+        left: 100;
+    }
+
+}
